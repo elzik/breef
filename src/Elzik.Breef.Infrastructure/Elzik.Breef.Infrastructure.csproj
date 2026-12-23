@@ -13,7 +13,7 @@
 		<PackageReference Include="Microsoft.SemanticKernel.Connectors.Ollama" />
 		<PackageReference Include="Microsoft.SemanticKernel.Connectors.OpenAI" />
 		<PackageReference Include="Refit" />
-		<PackageReference Include="Refit.HttpClientFactory" />
+		<PackageReference Include="Refit.HttpClientFactory.Reflection" />
 		<PackageReference Include="Refit.Reflection" />
 		<PackageReference Include="Serilog.Extensions.Hosting" />
 		<PackageReference Include="SonarAnalyzer.CSharp">
